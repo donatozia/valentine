@@ -1,0 +1,67 @@
+body {
+  height: 100vh;
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #ffafbd, #ffc3a0);
+  font-family: Arial, sans-serif;
+  overflow: hidden;
+}
+
+.card {
+  background: white;
+  padding: 40px;
+  border-radius: 10px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+  text-align: center;
+  width: 50%;
+  max-width: 350px;
+}
+
+h1 {
+  color: #ec0836;
+  margin-bottom: 20px;
+}
+
+.buttons {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  size: 50px;
+  height: 50px;
+  width: 100%;
+}
+
+button {
+  padding: 12px 22px;
+  font-size: 18px;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+}
+
+#yes {
+  background: #ff4d6d;
+  color: white;
+}
+
+#no {
+  background: #ddd;
+}
+
+#message {
+  margin-top: 5px;
+  margin-bottom: 10px;
+  font-size: 40px;
+  color: #ff4d6d;
+}
+
+.teddy {
+  display: none;
+  max-width: 200px;
+  margin-top: 20px;
+  margin-left: 75px;
+  border-radius: 10px;
+  justify-content: center;
+}
